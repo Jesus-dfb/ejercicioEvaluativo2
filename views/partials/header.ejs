@@ -1,0 +1,24 @@
+<header class="header">
+  <div class="header-fondo">
+    <div class="header-contenido">
+      <h1 class="logo">PokéDex</h1>
+      <p class="subtitulo">Enciclopedia Pokémon Completa</p>
+    </div>
+  </div>
+
+  <nav class="main-nav">
+    <ul>
+      <li class="<%= selectedType === 'Todos' ? 'active' : '' %>">
+        <a href="/">Todos</a>
+      </li>
+
+      <% if (types) { %>
+        <% types.forEach(function(tipo) { %>
+          <li class="<%= selectedType === tipo ? 'active' : '' %>">
+            <a href="/tipo/<%= encodeURIComponent(tipo) %>"><%= tipo %></a>
+          </li>
+        <% }) %>
+      <% } %>
+    </ul>
+  </nav>
+</header>

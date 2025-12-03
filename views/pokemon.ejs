@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>
+    <%= title %>
+  </title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <link rel="stylesheet" href="/stylesheets/pokemon.css">
+  <link rel="stylesheet" href="/stylesheets/header.css">
+</head>
+
+<body>
+  <%- include('partials/header.ejs') %>
+
+    <main class="container pokemon-detalle-container">
+      <article class="pokemon-detalle">
+        <h2 class="pokemon-detalle-name">
+          <%= pokemon.nombre %>
+        </h2>
+
+        <p class="pokemon-detalle-meta">
+          <span>
+            <%= pokemon.numero %>
+          </span><br>
+          <span>
+            <%= pokemon.tipo.join(', ') %></span>
+      </p>
+
+      <figure class="pokemon-detalle-image">
+        <img src="<%= pokemon.imagen %>" alt="<%= pokemon.nombre %>">
+      </figure>
+
+      <section class="pokemon-detalle-descripcion">
+        <!-- descripcion ya viene con HTML -->
+        <%- pokemon.descripcion %>
+      </section>
+
+      <p class="volver">
+        <a href="/">Volver a la PokéDex</a>
+      </p>
+    </article>
+  </main>
+
+  <%- include('partials/footer.ejs') %>
+</body>
+
+</html>

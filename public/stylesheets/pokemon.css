@@ -1,0 +1,48 @@
+.pokemon-detalle-container {
+    max-width: 960px;
+  }
+  
+  .pokemon-detalle {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+    padding: 30px 40px 35px;
+    text-align: center;
+  }
+  
+  .pokemon-detalle-nombre {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 2rem;
+  }
+  
+  .pokemon-detalle-meta {
+    margin: 0 0 20px;
+    font-size: 0.95rem;
+    color: #666;
+  }
+  
+  .pokemon-detalle-image img {
+    width: 100%;     
+    max-width: 800px;     
+    height: 400px;
+    margin: 0 auto 20px;
+    object-fit: contain;  
+  }
+  
+  
+  .pokemon-detalle-descripcion {
+    max-width: 650px;
+    margin: 0 auto 20px;
+    text-align: left;
+    line-height: 1.6;
+  }
+  
+  .pokemon-detalle-descripcion p {
+    margin-bottom: 0.9em;
+  }
+  
+  .volver a {
+    color: #2952d6;
+    font-weight: bold;
+  }
